@@ -1,6 +1,6 @@
 {
   "name": "moneycoach",
-  "displayName": "MoneyCoach",
+  "displayName": "MoneyCoach - Personal Finance",
   "version": "1.0.0",
   "description": "Monthly money reviews, subscription checks and bills forecasts from your own MoneyCoach data, in Claude. Read-only. Information, not financial advice.",
   "author": {

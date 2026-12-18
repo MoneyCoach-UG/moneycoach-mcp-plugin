@@ -1,4 +1,4 @@
-# MoneyCoach for Claude
+# MoneyCoach - Personal Finance
 
 Ask Claude about your own money, using your MoneyCoach data. MoneyCoach is a personal finance and budgeting app for iPhone, iPad, Mac and Apple Watch. This plugin connects Claude to MoneyCoach and adds four ready-made jobs that you can repeat every month.
 
