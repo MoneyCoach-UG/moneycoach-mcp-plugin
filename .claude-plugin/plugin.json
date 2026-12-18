@@ -8,6 +8,7 @@
     "url": "https://moneycoach.ai"
   },
   "homepage": "https://moneycoach.ai",
+  "repository": "https://github.com/MoneyCoach-UG/moneycoach-mcp-plugin",
   "keywords": [
     "personal finance",
     "budgeting",
