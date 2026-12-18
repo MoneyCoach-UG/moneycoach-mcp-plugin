@@ -1,0 +1,10 @@
+{
+  "name": "moneycoach",
+  "version": "14.1.2",
+  "description": "Read-only access to your MoneyCoach budgets, accounts, bills, goals and spending (US and EU banks).",
+  "mcpServers": {
+    "moneycoach": {
+      "httpUrl": "https://mcp.moneycoach.ai/mcp"
+    }
+  }
+}
