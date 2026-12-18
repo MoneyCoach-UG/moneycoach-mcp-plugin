@@ -1,0 +1,25 @@
+{
+  "name": "moneycoach",
+  "displayName": "MoneyCoach",
+  "version": "1.0.0",
+  "description": "Monthly money reviews, subscription checks and bills forecasts from your own MoneyCoach data, in Claude. Read-only. Information, not financial advice.",
+  "author": {
+    "name": "MoneyCoach",
+    "url": "https://moneycoach.ai"
+  },
+  "homepage": "https://moneycoach.ai",
+  "keywords": [
+    "personal finance",
+    "budgeting",
+    "expense tracking",
+    "net worth",
+    "cash flow",
+    "subscriptions",
+    "bills",
+    "spending"
+  ],
+  "documentationUrl": "https://moneycoach.ai/guides/how-to-connect-moneycoach-to-claude",
+  "supportUrl": "https://moneycoach.ai/support",
+  "privacyPolicyUrl": "https://moneycoach.ai/privacy-policy",
+  "termsOfServiceUrl": "https://moneycoach.ai/terms-of-use"
+}

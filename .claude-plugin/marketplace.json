@@ -1,0 +1,15 @@
+{
+  "name": "moneycoach",
+  "owner": {
+    "name": "MoneyCoach",
+    "url": "https://moneycoach.ai"
+  },
+  "description": "The MoneyCoach plugin for Claude: read-only money reviews, subscription checks and bills forecasts from your MoneyCoach data.",
+  "plugins": [
+    {
+      "name": "moneycoach",
+      "source": "./",
+      "description": "Monthly money reviews, subscription checks and bills forecasts from your own MoneyCoach data, in Claude. Read-only. Information, not financial advice."
+    }
+  ]
+}
