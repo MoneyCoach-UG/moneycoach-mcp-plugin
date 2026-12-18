@@ -1,6 +1,6 @@
 ---
 name: monthly-review
-description: Monthly money review from the user's own MoneyCoach data: income, spending, top categories, change from the previous month, budgets, savings goals and net worth. Use when the user asks for a monthly review, "how did I do last month", "month in review", "where did my money go", "monthly report", "how much did I spend last month", "which merchants did I spend the most at", "top spending categories", "what did I earn and spend", "am I spending more than last month", "did I stay on budget", "recap my finances", or "how are my budgets and goals". Read-only. Information, not financial advice.
+description: "Monthly money review from the user's own MoneyCoach data: income, spending, top categories, change from the previous month, budgets, savings goals and net worth. Use when the user asks for a monthly review, \"how did I do last month\", \"month in review\", \"where did my money go\", \"monthly report\", \"how much did I spend last month\", \"which merchants did I spend the most at\", \"top spending categories\", \"what did I earn and spend\", \"am I spending more than last month\", \"did I stay on budget\", \"recap my finances\", or \"how are my budgets and goals\". Read-only. Information, not financial advice."
 ---
 
 # Monthly money review

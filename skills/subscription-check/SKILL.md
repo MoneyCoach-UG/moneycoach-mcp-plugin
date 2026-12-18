@@ -1,6 +1,6 @@
 ---
 name: subscription-check
-description: Review the user's subscriptions and recurring costs saved in MoneyCoach: what they pay for, how often, what is due next, and the cost per month and per year in each currency. Use when the user asks "what subscriptions do I have", "what am I subscribed to", "how much do I spend on subscriptions", "list my recurring payments", "what renews this month", "audit my subscriptions", "did my subscription price go up", or "what are my recurring bills". Also use it when the user asks to cancel, delete or change a subscription, to explain that MoneyCoach in Claude is read-only. Read-only: it cannot cancel or change anything. Information, not financial advice.
+description: "Review the user's subscriptions and recurring costs saved in MoneyCoach: what they pay for, how often, what is due next, and the cost per month and per year in each currency. Use when the user asks \"what subscriptions do I have\", \"what am I subscribed to\", \"how much do I spend on subscriptions\", \"list my recurring payments\", \"what renews this month\", \"audit my subscriptions\", \"did my subscription price go up\", or \"what are my recurring bills\". Also use it when the user asks to cancel, delete or change a subscription, to explain that MoneyCoach in Claude is read-only. Read-only: it cannot cancel or change anything. Information, not financial advice."
 ---
 
 # Subscription check

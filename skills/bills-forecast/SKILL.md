@@ -1,6 +1,6 @@
 ---
 name: bills-forecast
-description: Forecast the bills and recurring payments due soon from the user's MoneyCoach data, by date and by currency. Use when the user asks "what bills are due this week", "what's due in the next two weeks", "what do I have to pay this month", "upcoming payments", "bills coming up", "how much do I need for bills", "forecast my bills", "what's coming out of my account next week", or "what is due before payday". Also use it when the user asks to pay, schedule or mark a bill as paid, to explain that MoneyCoach in Claude is read-only. Read-only: it cannot pay, schedule or change a bill. Information, not financial advice.
+description: "Forecast the bills and recurring payments due soon from the user's MoneyCoach data, by date and by currency. Use when the user asks \"what bills are due this week\", \"what's due in the next two weeks\", \"what do I have to pay this month\", \"upcoming payments\", \"bills coming up\", \"how much do I need for bills\", \"forecast my bills\", \"what's coming out of my account next week\", or \"what is due before payday\". Also use it when the user asks to pay, schedule or mark a bill as paid, to explain that MoneyCoach in Claude is read-only. Read-only: it cannot pay, schedule or change a bill. Information, not financial advice."
 ---
 
 # Bills forecast
