@@ -7,7 +7,7 @@ description: "Monthly money review from the user's own MoneyCoach data: income, 
 
 Build a short, factual review of one calendar month from the user's MoneyCoach data.
 
-Take every total from `get_cash_flow` and `get_spending_summary`. Do not build totals from the recurring list (`list_subscriptions`). It holds every active recurring entry, including recurring income and transfers, so it is not a record of spending.
+Take every total from `get_cash_flow` and `get_spending_summary`. Do not build totals from the recurring list (`list_subscriptions`). It lists what is planned to repeat, so it is not a record of spending.
 
 ## 1. Pick the period
 
