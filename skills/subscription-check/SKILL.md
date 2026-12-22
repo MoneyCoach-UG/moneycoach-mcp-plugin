@@ -15,8 +15,8 @@ list_subscriptions {}
 
 The result has `items` and a `summary`. Know what it holds:
 
-- `items` is every active recurring entry. It is **not** limited to expenses. A recurring salary, other income or a transfer can be in it. Items have no field that says expense or income, and no id.
-- `summary.upcoming30DaysTotal` adds the entries due in the next 30 days, income and transfers included. **Never present it as what the user pays for subscriptions.** Do not quote it as a cost at all.
+- `items` is every active recurring **expense**. Recurring income, transfers and one-time entries are already left out.
+- `summary.upcoming30DaysTotal` adds the expenses due in the next 30 days, in the app currency (`summary.currencyCode`). It holds bills as well as subscriptions, so do not call it the cost of the user's subscriptions. It is absent when no upcoming entry has an exchange rate.
 - MoneyCoach does not label which entry is a subscription and which is a bill. Do not guess. Group by `categoryName` and let the user say what counts as a subscription.
 - A `name` can be only a category such as "Groceries", or "Recurring Cost", when the user does not share payee names or transaction descriptions. Say so, and point to Share Payee & Merchant Names and Share Transaction Descriptions in the MoneyCoach app. It is the user's choice.
 
@@ -24,10 +24,9 @@ The result has `items` and a `summary`. Know what it holds:
 
 Work from the items, one by one:
 
-1. **Leave out** entries that look like income or transfers: a name or category such as Salary, Wages, Income, Pension, Refund, Dividend, Transfer, "To savings" or "From checking".
-2. **Ask** about entries where it is not clear (a generic name such as "Recurring Cost", or a category that could be either). List them in a short "Unclear" group and ask the user one question about them. Do not put them in a total.
-3. **Keep** the rest as costs.
-4. Say which entries you left out and why, by name, with amount and currency. For example: "I left out Salary (3,200 EUR a month) because it looks like income."
+1. **Keep** every item as a recurring cost.
+2. If the user asks only for subscriptions, use the categories to choose, say which categories you used, and list the other costs by name in one line.
+3. **Ask** one question about entries where it is not clear (a generic name such as "Recurring Cost"). Do not guess what they are.
 
 ## 3. Work out the cost
 
@@ -42,14 +41,14 @@ Monthly and yearly equivalents are your own estimates, so say "about". Use the r
 
 Add up per currency only. Never combine currencies. Show one subtotal per currency.
 
-If the user asks what is due soon ("what renews this month", "what do I pay in the next 30 days"), call `get_upcoming_bills { withinDays: 30 }` instead of using the summary. It returns expenses only, one row per due date, with one total per currency. Its window is 1 to 90 days. If the user wants only subscriptions, keep the rows whose category is the subscription category they chose, and add up per currency.
+If the user asks what is due soon ("what renews this month", "what do I pay in the next 30 days"), call `get_upcoming_bills { withinDays: 30 }` instead of using the summary. It returns one row per due date, with one total per currency. Its window is 1 to 90 days. If the user wants only subscriptions, keep the rows whose category is the subscription category they chose, and add up per currency.
 
 ## 4. Present it
 
-1. One line: how many recurring costs you kept, and how many entries you left out or are unclear.
+1. One line: how many recurring costs there are, and how many are unclear.
 2. A table grouped by category, largest estimated yearly cost first: name, amount and currency, interval, next due date, estimated yearly cost.
 3. A subtotal line per currency (estimated monthly and yearly).
-4. The left-out entries, and the unclear ones with your question.
+4. The costs outside the chosen categories, if any, and the unclear ones with your question.
 5. Facts worth a look, stated neutrally: costs due in the next 7 days; two costs with the same or a very similar name; costs with no `nextDueDate`; costs whose `endDate` is set. Do not tell the user to cancel or keep anything.
 
 ## 5. If the user asks about a price change

@@ -42,10 +42,32 @@ If you already added MoneyCoach from the Connectors directory, keep using it. It
 - Claude never adds amounts in different currencies together. You get one line or total per currency.
 - If an account has no exchange rate yet, or a rate is old, Claude says so and leaves it out of the app-currency total. It does not count it as zero.
 - If a list is cut off, Claude says so.
-- The recurring list in MoneyCoach holds every active recurring entry, including income and transfers. The subscription check leaves those out, says which, and asks you when it is unclear. For payments due soon it uses the bills forecast, which lists expenses only.
+- The recurring list holds your active recurring expenses. MoneyCoach does not label which one is a subscription and which is a bill, so the subscription check goes by category and asks you when it is unclear.
 - Payee and merchant names, and transaction descriptions, are off by default. Without them, an item's name can be only its category, such as "Groceries", and Claude says so. You choose whether to turn on Share Payee & Merchant Names and Share Transaction Descriptions in the MoneyCoach app.
 - The data can be behind the app, because it is the copy the app uploaded last.
 - If you ask Claude to add, change, delete, pay or cancel something, it tells you that it is read-only. Make the change in the MoneyCoach app.
+
+## Other assistants
+
+The same server works in every assistant that supports remote MCP servers with OAuth sign-in. The address is always `https://mcp.moneycoach.ai/mcp`, and no API key is needed.
+
+**OpenClaw**
+
+```
+openclaw mcp set moneycoach '{"url":"https://mcp.moneycoach.ai/mcp","transport":"streamable-http","auth":"oauth"}'
+openclaw mcp login moneycoach
+openclaw mcp doctor moneycoach --probe
+```
+
+**Hermes Agent**
+
+```
+hermes mcp add moneycoach --url https://mcp.moneycoach.ai/mcp --auth oauth
+```
+
+Hermes opens the sign-in page, then asks which tools to enable. Start a new session afterwards.
+
+For both, there is one skill with the setup steps and the rules for reading the numbers: [agent-skills/moneycoach-finance](agent-skills/moneycoach-finance/SKILL.md). It is separate from the Claude skills above.
 
 ## Your data
 
