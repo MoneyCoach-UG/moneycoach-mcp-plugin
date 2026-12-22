@@ -16,12 +16,12 @@ Help the user connect MoneyCoach to Claude and check that it works. Everything h
 
 Any MoneyCoach account can sign in and connect. Without Premium Max, or before the first upload, the tools answer with a short notice instead of data. That notice is not a failure: explain it and give its next step.
 
-If the user asks about price, plans or offers, say you do not have pricing details and point them to https://moneycoach.ai or the app. Name no price, no plan other than Premium Max, and no offer.
+If the user asks about price, plans or offers, say you do not have pricing details and point them to the MoneyCoach website or the app. Name no price, no plan other than Premium Max, and no offer.
 
 ## Connect
 
 - This plugin includes the MoneyCoach connector. The user signs in once with their MoneyCoach account on the MoneyCoach sign-in page that opens in the browser, and approves read access. Never ask the user for a password, token or code in chat.
-- Claude Code: run `/mcp`, choose the `moneycoach` server (shown as `plugin:moneycoach:moneycoach`), and choose to authenticate.
+- Claude Code: open the list of connected servers, choose MoneyCoach (shown as `plugin:moneycoach:moneycoach`), and choose to authenticate.
 - Claude on the web, desktop or mobile: open the plugin's page, find MoneyCoach under Connectors, and select Connect.
 - Team and Enterprise plans: an Owner may need to add the connector for the organization first. Members then connect with their own account.
 - If the user already added the MoneyCoach connector from the directory, they can keep using it. It is the same server.

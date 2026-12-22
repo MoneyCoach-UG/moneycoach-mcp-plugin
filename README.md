@@ -22,15 +22,10 @@ You can also ask anything else the MoneyCoach connector supports: your net worth
 3. Premium Max on that account.
 4. MCP & AI turned on in the app (Settings > MCP & AI), and the first upload finished. Claude sees a copy of your data that the app uploads, so it sees nothing until that upload is done.
 
-## Install and connect
+## Connect
 
-1. Add the MoneyCoach plugin from the Claude plugin directory. In Claude Code you can also run:
-
-   ```
-   /plugin install moneycoach --marketplace MoneyCoach-UG/moneycoach-mcp-plugin
-   ```
-
-2. Connect MoneyCoach when Claude asks. In Claude Code, run `/mcp`, choose the `moneycoach` server, and sign in. On claude.ai and in Cowork, open the plugin's page, find MoneyCoach under Connectors, and select Connect.
+1. Add the MoneyCoach plugin from the Claude plugin directory.
+2. Connect MoneyCoach when Claude asks. In Claude Code, open the list of connected servers, choose MoneyCoach, and sign in. On claude.ai and in Cowork, open the plugin's page, find MoneyCoach under Connectors, and select Connect.
 3. Sign in with your MoneyCoach account on the page that opens, and approve read access. The plugin stores no password, key or token.
 4. Ask "Set up MoneyCoach" and Claude checks that it can see your accounts.
 
@@ -46,28 +41,6 @@ If you already added MoneyCoach from the Connectors directory, keep using it. It
 - Payee and merchant names, and transaction descriptions, are off by default. Without them, an item's name can be only its category, such as "Groceries", and Claude says so. You choose whether to turn on Share Payee & Merchant Names and Share Transaction Descriptions in the MoneyCoach app.
 - The data can be behind the app, because it is the copy the app uploaded last.
 - If you ask Claude to add, change, delete, pay or cancel something, it tells you that it is read-only. Make the change in the MoneyCoach app.
-
-## Other assistants
-
-The same server works in every assistant that supports remote MCP servers with OAuth sign-in. The address is always `https://mcp.moneycoach.ai/mcp`, and no API key is needed.
-
-**OpenClaw**
-
-```
-openclaw mcp set moneycoach '{"url":"https://mcp.moneycoach.ai/mcp","transport":"streamable-http","auth":"oauth"}'
-openclaw mcp login moneycoach
-openclaw mcp doctor moneycoach --probe
-```
-
-**Hermes Agent**
-
-```
-hermes mcp add moneycoach --url https://mcp.moneycoach.ai/mcp --auth oauth
-```
-
-Hermes opens the sign-in page, then asks which tools to enable. Start a new session afterwards.
-
-For both, there is one skill with the setup steps and the rules for reading the numbers: [agent-skills/moneycoach-finance](agent-skills/moneycoach-finance/SKILL.md). It is separate from the Claude skills above.
 
 ## Your data
 
