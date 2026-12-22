@@ -6,12 +6,12 @@ It is read-only. Claude can look at your accounts, budgets, bills and spending. 
 
 ## What you can do
 
-| Job | Ask Claude | Shortcut |
-|---|---|---|
-| Set up and check the connection | "Set up MoneyCoach", "MoneyCoach shows no data" | `/moneycoach:setup` |
-| Monthly money review | "How did I do last month?", "Where did my money go?", "Did I stay on budget?" | `/moneycoach:monthly-review` |
-| Subscription check | "What subscriptions do I pay for?", "What does that cost per year?" | `/moneycoach:subscription-check` |
-| Bills forecast | "What bills are due in the next two weeks?", "What's due this week?" | `/moneycoach:bills-forecast` |
+| Job | Ask Claude |
+|---|---|
+| Set up and check the connection | "Set up MoneyCoach", "MoneyCoach shows no data" |
+| Monthly money review | "How did I do last month?", "Where did my money go?", "Did I stay on budget?" |
+| Subscription check | "What subscriptions do I pay for?", "What does that cost per year?" |
+| Bills forecast | "What bills are due in the next two weeks?", "What's due this week?" |
 
 You can also ask anything else the MoneyCoach connector supports: your net worth, account balances, budgets, savings goals, cash flow, and single transactions. Claude uses these 12 read-only tools: `list_accounts`, `get_account_details`, `list_budgets`, `get_budget_details`, `list_goals`, `get_goal_details`, `list_subscriptions`, `search_transactions`, `get_net_worth`, `get_spending_summary`, `get_cash_flow` and `get_upcoming_bills`.
 
@@ -24,10 +24,9 @@ You can also ask anything else the MoneyCoach connector supports: your net worth
 
 ## Connect
 
-1. Add the MoneyCoach plugin from the Claude plugin directory.
-2. Connect MoneyCoach when Claude asks. In Claude Code, open the list of connected servers, choose MoneyCoach, and sign in. On claude.ai and in Cowork, open the plugin's page, find MoneyCoach under Connectors, and select Connect.
-3. Sign in with your MoneyCoach account on the page that opens, and approve read access. The plugin stores no password, key or token.
-4. Ask "Set up MoneyCoach" and Claude checks that it can see your accounts.
+1. Connect MoneyCoach when Claude asks. In Claude Code, open the list of connected servers, choose MoneyCoach, and sign in. On claude.ai and in Cowork, open the plugin's page, find MoneyCoach under Connectors, and select Connect.
+2. Sign in with your MoneyCoach account on the page that opens, and approve read access. The plugin stores no password, key or token.
+3. Ask "Set up MoneyCoach" and Claude checks that it can see your accounts.
 
 If you already added MoneyCoach from the Connectors directory, keep using it. It is the same server, so you do not get two sets of tools.
 
