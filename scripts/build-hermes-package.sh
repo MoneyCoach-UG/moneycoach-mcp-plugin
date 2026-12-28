@@ -18,6 +18,9 @@ package=hermes/moneycoach
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT
 
+untracked="$(git ls-files --others agent-skills/moneycoach-finance)"
+[ -z "$untracked" ] || { echo "Untracked files would go into the package: $untracked" >&2; exit 1; }
+
 mkdir -p "$work/skills"
 cp -R agent-skills/moneycoach-finance "$work/skills/moneycoach-finance"
 python3 -I - "$package" "$work/mcp.json" <<'PY'

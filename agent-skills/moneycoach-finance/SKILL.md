@@ -28,7 +28,13 @@ openclaw mcp login moneycoach
 openclaw mcp doctor moneycoach --probe
 ```
 
-Hermes Agent (then start a new session):
+Hermes Agent, with the MoneyCoach plugin installed (then start a new session):
+
+```
+hermes mcp login moneycoach
+```
+
+Hermes Agent without the plugin (then start a new session):
 
 ```
 hermes mcp add moneycoach --url https://mcp.moneycoach.ai/mcp --auth oauth
