@@ -1,6 +1,6 @@
 ---
 name: moneycoach-finance
-description: "Answer questions about the user's own money from MoneyCoach over its read-only MCP server: spending by category, monthly review, budgets, savings goals, recurring costs, bills due soon, account balances and net worth. Use for \"how much did I spend last month\", \"what bills are due this week\", \"what is my net worth\", \"am I over budget\", or to connect MoneyCoach to OpenClaw or Hermes Agent. Needs the MoneyCoach app with Premium Max. Read-only. Information, not financial advice."
+description: "Read-only answers about the user's own money from their MoneyCoach account: spending, bills, budgets, savings goals, recurring costs, cash flow, account balances and net worth. Use when the user asks for MoneyCoach, or has connected MoneyCoach and asks about spending, bills, budgets or net worth. Do not use it for general money questions from a user who has not chosen MoneyCoach. Needs the MoneyCoach app with Premium Max, a paid subscription. Information, not financial advice."
 homepage: https://moneycoach.ai/mcp
 ---
 
