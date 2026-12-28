@@ -5,6 +5,9 @@ with Claude to access your own MoneyCoach data. You may not copy, modify,
 distribute, sublicense or sell the plugin or any part of it without prior
 written permission from MoneyCoach UG (haftungsbeschränkt).
 
+Exception: the files in hermes/moneycoach and agent-skills/moneycoach-finance are
+licensed under MIT No Attribution (hermes/moneycoach/LICENSE).
+
 The plugin is provided "as is", without warranty of any kind, to the extent
 permitted by applicable law.
 
