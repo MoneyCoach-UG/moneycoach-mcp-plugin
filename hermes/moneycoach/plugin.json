@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "moneycoach",
+  "version": "1.0.0",
+  "description": "Read-only answers about your own money from MoneyCoach: spending, bills, budgets, goals, cash flow and net worth. Information, not financial advice.",
+  "author": {
+    "name": "MoneyCoach",
+    "url": "https://moneycoach.ai"
+  },
+  "homepage": "https://moneycoach.ai/mcp",
+  "repository": "https://github.com/MoneyCoach-UG/moneycoach-mcp-plugin",
+  "keywords": [
+    "personal-finance",
+    "budgeting",
+    "expense-tracking",
+    "net-worth",
+    "cash-flow",
+    "bills",
+    "mcp",
+    "read-only"
+  ]
+}
